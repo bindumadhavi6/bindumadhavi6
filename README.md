@@ -1,27 +1,37 @@
 # Hi, I'm Bindu Madhavi 👋
 
-### Aspiring GIS Mapping Associate | QGIS Learner | Data Enthusiast
+### Aspiring GIS Mapping Associate | QGIS | GIS Data Mapping
 
-Welcome to my GitHub profile!
+I am an aspiring GIS professional interested in geospatial data, digital mapping, and spatial analysis.
 
-I'm learning GIS mapping, spatial data analysis, and data visualization through practical projects.
+I am building practical skills through hands-on projects using QGIS and Power BI.
 
-## 🛠️ Skills
+### 🛠️ Technical Skills
 - QGIS
-- GIS Mapping
-- Spatial Data Analysis
-- Microsoft Excel
+- GIS Data Mapping
+- Building Footprint Digitization
+- Attribute Table Management
+- Spatial Data Validation
 - Power BI
-- HTML & CSS
+- Microsoft Excel
 
-## 📂 My Projects
-- Hyderabad GIS Mapping
-- Power BI Projects
-- HTML & CSS Projects
+### 📍 GIS Projects
+- Hyderabad GIS Mapping Project
+- Building Footprint Mapping
+- School Location Mapping
 
-## 🎯 Career Goal
-To build a career as a GIS Mapping Associate and contribute to real-world mapping projects.
+### 📊 Other Projects
+- Power BI Data Visualization
+- Dashboard Development
 
-## 📫 Connect with me
-- GitHub: [bindumadhavi6](https://github.com/bindumadhavi6)
+### 🎯 Career Goal
+Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associate where I can apply my mapping skills and continue learning.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/bindumadhavi6
+
+---
+
+*Always learning, mapping, and improving my skills!*
+
 
