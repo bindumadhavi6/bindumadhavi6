@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Bindu Madhavi 👋
 
-<!--
-**bindumadhavi6/bindumadhavi6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring GIS Mapping Associate | QGIS Learner | Data Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning GIS mapping, spatial data analysis, and data visualization through practical projects.
+
+## 🛠️ Skills
+- QGIS
+- GIS Mapping
+- Spatial Data Analysis
+- Microsoft Excel
+- Power BI
+- HTML & CSS
+
+## 📂 My Projects
+- Hyderabad GIS Mapping
+- Power BI Projects
+- HTML & CSS Projects
+
+## 🎯 Career Goal
+To build a career as a GIS Mapping Associate and contribute to real-world mapping projects.
+
+## 📫 Connect with me
+- GitHub: [bindumadhavi6](https://github.com/bindumadhavi6)
+
