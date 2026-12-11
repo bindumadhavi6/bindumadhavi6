@@ -19,6 +19,7 @@ I am building practical skills through hands-on projects using QGIS and Power BI
 - Hyderabad GIS Mapping Project
 - Building Footprint Mapping
 - School Location Mapping
+- Guntur Urban Infrastructure Mapping
 
 ### 📊 Other Projects
 - Power BI Data Visualization
