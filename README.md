@@ -56,6 +56,10 @@ Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associa
 ### 📈 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bindumadhavi6&show_icons=true&theme=default)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bindumadhavi6&layout=compact&theme=default)
 ---
 
 *Always learning, mapping, and improving my skills!*
