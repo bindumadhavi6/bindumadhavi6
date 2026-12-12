@@ -60,6 +60,21 @@ Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associa
 ### 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bindumadhavi6&layout=compact&theme=default)
+
+### 📬 Connect With Me
+
+- GitHub: [bindumadhavi6](https://github.com/bindumadhavi6)
+- Interested in: GIS Mapping | Remote Sensing | Spatial Analysis
+### 🗺️ GIS Portfolio Highlights
+
+| Project | Tools Used |
+|---|---|
+| Hyderabad GIS Mapping | QGIS, OpenStreetMap |
+| Guntur Building Footprint Digitization | QGIS |
+| Vijayawada Flood Susceptibility Mapping | QGIS, DEM |
+### 👀 Profile Visitors
+
+![Visitor Count](https://komarev.com/ghpvc/?username=bindumadhavi6&color=blue)
 ---
 
 *Always learning, mapping, and improving my skills!*
