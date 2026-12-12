@@ -1,4 +1,6 @@
-[GIS Profile Banner](./GIS_Profile_Banner.png)
+<p align="center">
+  <img src="GIS_Profile_Banner.png" alt="GIS Profile Banner" width="100%">
+</p>
 # Hi, I'm Bindu Madhavi 👋
 
 ### Aspiring GIS Mapping Associate | QGIS | GIS Data Mapping
