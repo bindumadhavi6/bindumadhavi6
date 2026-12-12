@@ -53,7 +53,9 @@ Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associa
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/bindumadhavi6
+### 📈 GitHub Stats
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bindumadhavi6&show_icons=true&theme=default)
 ---
 
 *Always learning, mapping, and improving my skills!*
