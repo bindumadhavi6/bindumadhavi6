@@ -1,4 +1,4 @@
-[GIS Profile Banner](GIS_Profile_Banner.png)
+[GIS Profile Banner](./GIS_Profile_Banner.png)
 # Hi, I'm Bindu Madhavi 👋
 
 ### Aspiring GIS Mapping Associate | QGIS | GIS Data Mapping
