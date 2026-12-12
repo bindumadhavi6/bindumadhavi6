@@ -1,3 +1,4 @@
+[GIS Profile Banner](GIS_Profile_Banner.png)
 # Hi, I'm Bindu Madhavi 👋
 
 ### Aspiring GIS Mapping Associate | QGIS | GIS Data Mapping
@@ -44,7 +45,7 @@ I am building practical skills through hands-on GIS projects using QGIS, Power B
 ### 🎯 Career Goal
 Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associate where I can apply my mapping skills and continue developing my geospatial knowledge.
 
-[GIS Profile Banner](GIS_Profile_Banner.png)
+
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/bindumadhavi6
