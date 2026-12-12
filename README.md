@@ -46,7 +46,7 @@ I am building practical skills through hands-on GIS projects using QGIS, Power B
 
 ### 🎯 Career Goal
 Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associate where I can apply my mapping skills and continue developing my geospatial knowledge.
-### 📍 Featured GIS Projects
+
 
 -- [Vijayawada Urban Flood Susceptibility Mapping](https://github.com/bindumadhavi6/Vijayawada-Urban-Flood-Mapping.)
 
