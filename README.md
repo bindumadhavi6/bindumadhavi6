@@ -2,9 +2,9 @@
 
 ### Aspiring GIS Mapping Associate | QGIS | GIS Data Mapping
 
-I am an aspiring GIS professional interested in geospatial data, digital mapping, and spatial analysis.
+I am an aspiring GIS professional interested in geospatial data, digital mapping, spatial analysis, and data visualization.
 
-I am building practical skills through hands-on projects using QGIS and Power BI.
+I am building practical skills through hands-on GIS projects using QGIS, Power BI, and Microsoft Excel.
 
 ### 🛠️ Technical Skills
 - QGIS
@@ -12,21 +12,37 @@ I am building practical skills through hands-on projects using QGIS and Power BI
 - Building Footprint Digitization
 - Attribute Table Management
 - Spatial Data Validation
+- Raster and Vector Data Processing
+- DEM and Slope Analysis
 - Power BI
 - Microsoft Excel
 
-### 📍 GIS Projects
+### 💻 Tools & Technologies
+- QGIS
+- OpenStreetMap
+- Overpass Turbo
+- Power BI
+- Microsoft Excel
+
+### 📍 Featured GIS Projects
 - Hyderabad GIS Mapping Project
-- Building Footprint Mapping
+- Guntur Building Footprint Digitization
+- Vijayawada Urban Flood Susceptibility Mapping
 - School Location Mapping
-- Guntur Urban Infrastructure Mapping
+- Urban Infrastructure Mapping
 
 ### 📊 Other Projects
 - Power BI Data Visualization
 - Dashboard Development
 
+### 📚 Currently Learning
+- Advanced QGIS
+- Remote Sensing
+- Spatial Analysis
+- Geospatial Data Visualization
+
 ### 🎯 Career Goal
-Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associate where I can apply my mapping skills and continue learning.
+Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associate where I can apply my mapping skills and continue developing my geospatial knowledge.
 
 ### 📫 Connect With Me
 - GitHub: https://github.com/bindumadhavi6
@@ -34,5 +50,6 @@ Seeking an entry-level opportunity as a GIS Mapping Associate or Mapping Associa
 ---
 
 *Always learning, mapping, and improving my skills!*
+
 
 
